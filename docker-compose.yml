@@ -1,0 +1,8 @@
+services:
+  app:
+    build: ./backend
+    ports:
+      - "5005:5005"
+  frontend:
+    build: ./frontend
+    image: osteovision

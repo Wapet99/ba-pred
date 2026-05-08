@@ -1,0 +1,13 @@
+# Ignore training dataset
+training/data/
+
+# Ignore any pycache
+__pycache__/
+
+# Ignore environment files
+.env
+.venv/
+venv/
+
+# Ignore jupyter checkpoints
+.ipynb_checkpoints

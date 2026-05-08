@@ -1,0 +1,5 @@
+/backend/training/data/*
+!/backend/training/data/.gitkeep
+!/backend/training/data/test.csv
+!/backend/training/data/train.csv
+!/backend/training/data/validation.csv
